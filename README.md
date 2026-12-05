@@ -37,7 +37,7 @@ Hello
       <img height="200" alt="Screenshot_2022-12-22_at_23 08 11-removebg-preview" src="https://user-images.githubusercontent.com/44261381/209237088-3bbb1512-7486-4c36-afd8-bb60077d067b.png" alt="Avatar photo of Lotifur Shabbir">
   </div>
   <div align=center>
-      <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&size=35&duration=3500&pause=300&color=A89568&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+Lotifur+Shabbir;Welcome+to+my+profile!;Description+of+myself%3A;Competitive+Programmer;Full+Stack+Developer;Inquisitive+by+nature;AI+enthusiast;Marvel+lover;Confident+and+ambitious;Kind+at+heart;Love+to+learn" alt="Typing SVG" /></a>
+      <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&size=35&duration=3500&pause=300&color=A89568&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+MD+ABU+ ZIMAM;Welcome+to+my+profile!;Description+of+myself%3A;Full+Stack+Developer;Inquisitive+by+nature;AI+enthusiast;Marvel+lover;Confident+and+ambitious;Kind+at+heart;Love+to+learn" alt="Typing SVG" /></a>
   </div>
 </div>
 
@@ -54,15 +54,14 @@ Hello
  * @constructor
  * @param {string} city - Dhaka, Bangladesh.
  * @param {string} languagues - English, Bengali.
- * @param {string} jobTitle - Competitive Programmer.
  * @param {string} specialization - Love to solve problems.
  * @param {string} interests - AI, writing & problem-solving.
  * @param {string} hobbies - Watching movies, reading, traveling & thinking.
- * @param {string} education - BSc CompSci, BRAC University.
+ * @param {string} education - BSc CompSci, American Internation University of Bangladesh.
  * @param {string} approachable - Yes, to collaborate on exciting projects, don't hesitate to react out.
  * @param {string} stength - Resolute.
  * @param {string} weakness - Shyness.
- * @param {Date} birthday - July 2004.
+ * @param {Date} birthday - November 2004.
  * @throws {Punch} To any and all bugs.
  */
 ```
@@ -196,19 +195,7 @@ If you have any questions about web development, writing mistake-free documentat
 
 ![Bottom of pokeball](https://user-images.githubusercontent.com/44261381/209363271-905d2a5e-8a18-44c0-a450-45dddd4d5036.png)
 
-</div>
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align=center>
-  <img width=390 src="https://streak-stats.demolab.com/?user=MDABUZIMAM&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats-salesp07.vercel.app/api?username=LotifurShabbir&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
 
-</div>
-
-<br/><br/>
-<hr/>
-<div align="center">
   <h2>🐍 My Contributions 🐍</h2>
   <br>
   <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/LotifurShabbir/LotifurShabbir/output/github-contribution-grid-snake.svg" />
